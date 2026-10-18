@@ -61,7 +61,7 @@ flowchart TB
 ### セットアップ
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/youtoishi754/attendance-management-app.git
 cd attendance-management-app
 cp .env.example .env
 composer install
